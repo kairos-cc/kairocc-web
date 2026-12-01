@@ -1,8 +1,8 @@
 # Jekyll settings for kairoscc.io (GitHub Pages).
 # Only files with front matter are processed; the existing static pages are copied as-is.
 title: The Window
-tagline: Field notes on data platforms, lakehouses and building products.
-description: Field notes on data platforms, lakehouses and building products, by Kai Silva, founder of Kairos Consulting Collective.
+tagline: Notes on data platforms, leadership and building companies, with the occasional detour into life.
+description: Notes on data platforms, leadership, industry shifts and building companies, by Kai Silva, founder of Kairos Consulting Collective.
 url: https://kairoscc.io
 lang: en_US
 timezone: America/Los_Angeles

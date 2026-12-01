@@ -2,6 +2,7 @@
 title: "Why Unity Catalog Returns 403 Right After terraform apply on Azure"
 description: "Your role assignments succeeded. Your storage credential still can't reach storage. Here's why, and the four-line Terraform fix that stops it from happening again."
 category_label: Azure · Unity Catalog · Terraform
+date: 2026-12-01 09:00:00 -0800
 ---
 
 You run `terraform apply` against a fresh Azure subscription. The Access Connector is created. The role assignment on your storage account is created. Terraform moves on to the Unity Catalog storage credential and external locations, and then:
