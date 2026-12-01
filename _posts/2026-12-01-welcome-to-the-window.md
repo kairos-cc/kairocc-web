@@ -1,63 +1,77 @@
 ---
 title: "Welcome to The Window"
-description: "What Kairos means, who's writing this, and what you'll find here: data platforms, leadership, industry shifts, and the occasional note on life."
+description: "From backup catcher to building data platforms: what Kairos means, how I got here, and what you'll find on this blog."
 category_label: Introduction
 cta: false
 date: 2026-12-01 08:00:00 -0800
 ---
 
+For most of my life, baseball was Plan A.
+
+Actually, baseball was Plan A through Z. There was no backup. It was pro baseball or failure, and I'd made my peace with that math.
+
+So after high school I bounced from junior college to junior college, chasing whatever starting spot gave me the best shot at getting seen by pro scouts. I was team captain at Glendale College. I eventually landed at Vanguard University of Southern California, where I was a backup catcher majoring in music.
+
+Somewhere in there, sitting on a bench I wasn't supposed to be sitting on, it hit me: I'm not starting, I'm getting "older," and I don't have a plan. Not a backup plan. A *plan*.
+
+That was the first window I can point to.
+
+## Two Kinds of Time
+
 The ancient Greeks had two words for time.
 
-**Chronos** is the time on the clock: seconds, quarters, fiscal years. It's measurable and it only moves in one direction. Most of our work runs on chronos. Sprints, roadmaps, deadlines.
+**Chronos** is clock time. Seconds, sprints, fiscal quarters. It's measurable and it only moves one direction.
 
-**Kairos** is different. It means the *right* time: the opportune moment, the point at which acting actually changes the outcome. Scholars trace the word back to two crafts. In archery, it's the instant an arrow can be released with enough force to hit its mark. In weaving, it's the moment the shuttle can pass through the threads. Wait too long and the opening closes.
+**Kairos** is the *right* time: the opportune moment when acting actually changes the outcome. Scholars trace the word back to archery, the instant an arrow can be released with enough force to hit its mark, and to weaving, the moment the shuttle can pass through the threads. The sculptor Lysippos even made a famous bronze of Kairos with a full lock of hair in front and a bald head in back. You grab opportunity by the forelock as it comes toward you. Once it's past, there's nothing to hold onto.
 
-The Greeks even turned it into a figure. The sculptor Lysippos made a famous bronze of Kairos: a young man with a full lock of hair at the front and a bald head at the back. You can grab opportunity by the forelock as it comes toward you. Once it's past, there's nothing to hold onto. That's where the old phrase "take time by the forelock" comes from.
+I believe life hands you these windows. Not constantly, and rarely when it's convenient. You can climb through, or you can watch them close. Looking back, every good thing in my career came from climbing through one, usually before I felt ready.
 
-## Why I Named the Company Kairos
+## Climbing Through
 
-{% comment %}KAI: this section is in your voice; adjust anything that isn't true to why you chose the name.{% endcomment %}
+**Business.** I switched to business because it seemed broad enough to figure out later. Then I found out I actually loved it, specifically the operating side: how organizations are structured, how work flows, how systems make people better. I'd always been the guy organizing the group project or captaining the team. I also always wanted to be my own boss.
 
-Every data team I've worked with has a Kairos moment, usually sooner than it expects. It's the point where the platform decisions you make (how identity works, where the data lands, how code gets to production) start to compound, for better or worse. Get them right early and everything after is faster. Get them wrong and you spend the next two years paying interest on them.
+**Gyms and startups.** A close friend and I tried a handful of ventures together, which eventually led us to coaching at a CrossFit gym. When the owner decided to leave, we took it over. Then my friend moved his family somewhere more affordable than California, and just like that, I was a business owner. I finished my MBA at Pepperdine Graziadio during that stretch.
 
-Kairos Consulting Collective exists to help people catch that moment instead of finding it in hindsight. Today that means two products:
+Later I closed the gym for a new opportunity: an app startup called Dude I Need A Truck. I wore every hat. Operations, marketing, sales, investor pitches. I even did a lot of the actual moving. When my partners decided to take the company in a different direction, the revenue went with them, and I needed something new.
 
-- **[Kairos Data Systems](https://datasystems.kairoscc.io/?utm_source=blog&utm_medium=referral&utm_campaign=the_window&utm_content=welcome)**, starting with the Universal Lakehouse Factory: the Terraform and Databricks Asset Bundles foundation I kept rebuilding by hand, packaged so a team can own it on day one.
-- **[Rackside](/rackside/)**, a garage gym training app for iPhone, Apple Watch and Apple TV, because I wanted training that knew what was actually in my garage.
+**Data.** That's the window that changed everything. I got a job that started as, honestly, being the reporting guy: sales reports in Excel. Then someone gave me the chance to learn how to build a data platform on the job. A Postgres database on Linux, AWS Redshift, and cron jobs holding the whole thing together. (Fun fact I didn't know at the time: "cron" takes its name from *chronos*. My first data platform literally ran on clock time.)
 
-They look unrelated. They come from the same instinct: find the thing people rebuild from scratch every time, and build it properly once.
+I taught myself SQL and Python through online courses, then BI tools, first Sisense, then Tableau. I was a one-person data team building dashboards that executives used to steer the business, and I loved it. Eventually I'd outgrown the role.
 
-## Who's Writing
+**Consulting.** Technology consulting was a crash course: software architecture, Agile, and more tech stacks in two years than most people see in ten. It's where I earned my first Databricks certification and where I started leading, teaching and coaching other engineers. When the industry shifted, a mentor and I set out to build a data practice of our own. It wasn't what we expected, but it taught me a lot, and it got me thinking like an entrepreneur again.
 
-I'm Kai Silva, founder of Kairos. I've spent more than ten years in solutions engineering and data, from start-ups and consulting to enterprise data platforms. I hold an MBA from Pepperdine Graziadio and I'm a Databricks Certified Data Engineer Professional.
+**Today.** I build data products for a living, and I spend my own time building products of my own. That's Kairos.
 
-{% comment %}KAI: optional — add a line about your current role in general terms only (no employer name), or leave it out.{% endcomment %}
+## Why Kairos
 
-The thread through all of it: I've sat on both sides of the table. I've been the engineer wiring IAM roles at midnight and the person explaining to stakeholders why that work matters. Most of what I've learned lives in the space between those two jobs, and that's what I want to write about.
+Kairos Consulting Collective is how I act on the windows.
 
-{% comment %}KAI: optional — a sentence about family or life outside work, if you want readers to know it.{% endcomment %}
+The thread through gyms, startups, Excel, Redshift and consulting is the same: I like taking a messy, real-world problem and building a system that makes it simple. Kairos exists to do exactly that, as products people can own instead of projects they have to keep paying for.
+
+Right now that's two products:
+
+- **[Kairos Data Systems](https://datasystems.kairoscc.io/?utm_source=blog&utm_medium=referral&utm_campaign=the_window&utm_content=welcome)**, starting with the Universal Lakehouse Factory: the Databricks foundation I kept rebuilding by hand, packaged so a team can own it on day one.
+- **[Rackside](/rackside/)**, a garage gym training app for iPhone, Apple Watch and Apple TV. Former CrossFit coach, current garage lifter. This one was personal.
 
 ## What The Window Covers
 
-The name is a nod to Kairos: a window is an opening, and most good decisions happen because someone noticed one. (Engineers will also recognize it from streaming, where a window is how you group events in time. That's a happy accident.)
+The name is the whole idea: a window is an opening, and good decisions usually happen because someone noticed one in time. (Engineers will also recognize it from streaming, where a window groups events in time. Happy accident.)
 
 Here's what you'll find:
 
-1. **Building data platforms.** Hands-on and specific: Databricks, Unity Catalog, Terraform, CI/CD, cost, and the failure modes nobody puts in the docs. Real code, written from things I've built.
-2. **Architecture and data strategy.** The decisions above the code: build versus buy, what a data product actually is, where governance belongs, how to tell when a platform is "done enough."
-3. **Leadership and organizations.** How technical teams are structured, how work gets prioritized, how to lead people who know more about their systems than you do, and how to communicate technical risk to people who don't want to hear it.
-4. **Industry shifts.** What's changing and what it means for data teams: AI in the engineering workflow, the open table format landscape, platform consolidation, and the changing shape of data roles.
-5. **Building Kairos.** Field notes from running a small product company: launches, pricing, what worked, what didn't, with real numbers where I can share them.
-6. **Life, occasionally.** Systems over goals, training in the garage, and whatever else I learn the hard way that seems worth passing on.
+1. **Building data platforms.** Hands-on and specific: Databricks, Unity Catalog, Terraform, CI/CD, cost, and the failure modes nobody puts in the docs.
+2. **Architecture and data strategy.** The decisions above the code: build versus buy, what a data product actually is, when a platform is "done enough."
+3. **Leadership and organizations.** Structuring teams, prioritizing work, leading people who know their systems better than you do, and explaining technical risk to people who don't want to hear it.
+4. **Industry shifts.** AI in the engineering workflow, the table format landscape, platform consolidation, and the changing shape of data roles.
+5. **Building Kairos.** Launches, pricing, what worked and what didn't, with real numbers when I can share them.
+6. **Life, occasionally.** Systems over goals, training in the garage, career pivots, and whatever else I learn the hard way.
 
-## What It Won't Be
+## Ground Rules
 
-A few ground rules, so you know what you're getting:
-
-- **No hype.** If something is overrated, I'll say so. If I'm guessing, I'll say that too.
+- **No hype.** If something's overrated, I'll say so. If I'm guessing, I'll say that too.
 - **No one else's secrets.** I don't write about clients' or employers' systems. Examples come from my own products and public information.
-- **No undisclosed sponsorships.** If anyone ever pays for a mention, it will say so at the top.
+- **No undisclosed sponsorships.** If anyone ever pays for a mention, it'll say so at the top.
 
-New posts come about twice a month. Follow along by [RSS](/blog/feed.xml) or on [LinkedIn](https://www.linkedin.com/in/hire-kai/), and if there's a topic you want covered, email me at [info@kairoscc.io](mailto:info@kairoscc.io).
+New posts land about twice a month. Follow along by [RSS](/blog/feed.xml) or on [LinkedIn](https://www.linkedin.com/in/hire-kai/), and if there's something you want me to write about, email [info@kairoscc.io](mailto:info@kairoscc.io).
 
-The opening is there. Let's go through it.
+Plan A didn't work out. Every plan after it came from a window I almost missed. This blog is where I'll keep pointing them out.
