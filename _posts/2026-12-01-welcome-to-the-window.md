@@ -40,7 +40,11 @@ I taught myself SQL and Python through online courses, then BI tools, first Sise
 
 **Consulting.** Technology consulting was a crash course: software architecture, Agile, and more tech stacks in two years than most people see in ten. It's where I earned my first Databricks certification and where I started leading, teaching and coaching other engineers. When the industry shifted, a mentor and I set out to build a data practice of our own. It wasn't what we expected, but it taught me a lot, and it got me thinking like an entrepreneur again.
 
-**Today.** I build data products for a living, and I spend my own time building products of my own. That's Kairos.
+**Today.** My full-time work is in enterprise data. I've helped design and launch a lakehouse from the ground up: the operational and analytical layers, dbt, integrations with the systems around it, CI/CD, and the functional and technical specs that keep everyone building the same thing. I lead workstreams that turn business partners' problems into working data products, and I spend a lot of my time enabling the engineers who build them.
+
+Lately my focus has turned to AI enablement: defining how technology teams actually adopt AI in their day-to-day work, and helping people build the skills to use it. Meeting them where they are, and giving them a path to where they're going. It's some of the most energizing work I've done.
+
+On my own time, I build products of my own. That's Kairos.
 
 ## Why Kairos
 
