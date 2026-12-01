@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include analytics.html %}    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% seo %}
+    {% feed_meta %}
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <link rel="stylesheet" href="/assets/css/code.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+    <nav class="max-w-3xl mx-auto px-6 pt-8 flex items-center justify-between">
+        <a href="/" class="inline-flex items-center gap-3" aria-label="Kairos Consulting Collective home"><img src="/assets/kairos-mark.svg" alt="" class="h-7 w-auto"><span class="font-black tracking-widest text-lg text-slate-100">KAIROS</span></a>
+        <a href="/blog/" class="text-sm font-bold text-teal-400 hover:text-teal-300 transition">The Window</a>
+    </nav>
+
+    {{ content }}
+
+    <footer class="border-t border-slate-900 max-w-3xl mx-auto px-6 py-12 text-xs text-slate-500 space-y-2">
+        <p class="text-slate-400 font-semibold">The Window by Kai Silva · <a href="/" class="hover:text-teal-400">Kairos Consulting Collective</a></p>
+        <p><a href="/blog/feed.xml" class="hover:text-teal-400">RSS</a> · <a href="https://www.linkedin.com/in/hire-kai/" class="hover:text-teal-400">LinkedIn</a> · <a href="https://datasystems.kairoscc.io/legal/privacy" class="hover:text-teal-400">Privacy</a></p>
+        <p>© {{ site.time | date: "%Y" }} Kairos Consulting Collective, LLC. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

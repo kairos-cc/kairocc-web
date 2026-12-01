@@ -1,0 +1,10 @@
+/* Minimal dark theme for Rouge syntax highlighting, matched to the Kairos palette */
+.highlight { background: #0F172A; }
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .ch { color: #64748B; font-style: italic; } /* comments */
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kr { color: #2DD4BF; }                     /* keywords */
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sx, .highlight .dl { color: #FACC15; }     /* strings */
+.highlight .si { color: #F1F5F9; }                                                                    /* interpolation */
+.highlight .na, .highlight .nb, .highlight .nv, .highlight .nx { color: #CBD5E1; }                    /* names */
+.highlight .nf, .highlight .nc { color: #5EEAD4; }                                                    /* functions, blocks */
+.highlight .m, .highlight .mi, .highlight .mf, .highlight .kc { color: #C2803A; }                    /* numbers, constants */
+.highlight .o, .highlight .p { color: #94A3B8; }                                                      /* operators, punctuation */

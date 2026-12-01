@@ -1,0 +1,27 @@
+---
+layout: blog
+---
+<article class="max-w-3xl mx-auto px-6 pt-14 pb-16">
+    <header class="mb-10">
+        <p class="text-xs font-bold uppercase tracking-widest text-teal-400 mb-4"><a href="/blog/" class="hover:text-teal-300">The Window</a>{% if page.category_label %} · {{ page.category_label }}{% endif %}</p>
+        <h1 class="text-4xl md:text-5xl font-black tracking-tight leading-tight mb-6">{{ page.title }}</h1>
+        {% if page.description %}<p class="text-xl text-slate-400 mb-6">{{ page.description }}</p>{% endif %}
+        <div class="flex items-center gap-3 text-sm text-slate-400">
+            <img src="/assets/founder/kai-silva-400.jpg" alt="" width="40" height="40" class="w-10 h-10 rounded-full object-cover border border-slate-800">
+            <span><a href="/founder/" class="text-slate-200 hover:text-teal-400">Kai Silva</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read</span>
+        </div>
+    </header>
+
+    <div class="prose prose-invert prose-slate max-w-none prose-headings:font-black prose-headings:tracking-tight prose-a:text-teal-400 hover:prose-a:text-teal-300 prose-code:text-teal-300 prose-code:before:content-none prose-code:after:content-none prose-pre:bg-slate-900 prose-pre:border prose-pre:border-slate-800">
+        {{ content }}
+    </div>
+
+    {% if page.cta != false %}
+    <aside class="mt-14 bg-slate-900 border border-slate-800 rounded-2xl p-8">
+        <p class="text-xs font-bold uppercase tracking-widest text-teal-400 mb-3">Kairos Data Systems</p>
+        <h2 class="text-2xl font-black mb-3">Skip the Plumbing</h2>
+        <p class="text-slate-300 mb-6">The Universal Lakehouse Factory is Terraform and Databricks Asset Bundles for a production Medallion lakehouse on AWS or Azure, with fixes like this one already built in. One-time purchase, private GitHub repo, full source.</p>
+        <a href="https://datasystems.kairoscc.io/?utm_source=blog&amp;utm_medium=referral&amp;utm_campaign=the_window&amp;utm_content={{ page.slug }}" class="inline-block bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold px-5 py-2 rounded-xl transition">See What's Inside</a>
+    </aside>
+    {% endif %}
+</article>
