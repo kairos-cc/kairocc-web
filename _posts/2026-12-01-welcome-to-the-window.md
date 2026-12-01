@@ -10,7 +10,7 @@ For most of my life, baseball was Plan A.
 
 Actually, baseball was Plan A through Z. There was no backup. It was pro baseball or failure, and I'd made my peace with that math.
 
-So after high school I bounced from junior college to junior college, chasing whatever starting spot gave me the best shot at getting seen by pro scouts. I was team captain at Glendale College. I eventually landed at Vanguard University of Southern California, where I was a backup catcher majoring in music.
+So after high school I bounced from junior college to junior college, chasing whatever starting spot gave me the best shot at getting seen by pro scouts. I was team captain at Glendale College. I eventually landed at Vanguard University of Southern California, where I was a backup catcher majoring in music. (I can still play guitar. The catching is more hit or miss.)
 
 Somewhere in there, sitting on a bench I wasn't supposed to be sitting on, it hit me: I'm not starting, I'm getting "older," and I don't have a plan. Not a backup plan. A *plan*.
 
@@ -45,6 +45,13 @@ I taught myself SQL and Python through online courses, then BI tools, first Sise
 Lately my focus has turned to AI enablement: defining how technology teams actually adopt AI in their day-to-day work, and helping people build the skills to use it. Meeting them where they are, and giving them a path to where they're going. It's some of the most energizing work I've done.
 
 On my own time, I build products of my own. That's Kairos.
+
+When I'm not building something, I'm in South Orange County with my wife (married since 2018) and our two cavapoo girls, Shirley and Darla, usually whipping up tacos or protein pancakes on my Blackstone griddle.
+
+<figure class="not-prose my-10">
+  <img src="/assets/blog/shirley-and-darla-laguna.jpg" alt="Shirley and Darla, two red cavapoos, standing on the grass behind a picnic blanket at sunset" width="1000" height="1333" loading="lazy" class="w-full max-w-md mx-auto rounded-2xl border border-slate-800">
+  <figcaption class="text-center text-sm text-slate-500 mt-3">Shirley and Darla, supervising a sunset picnic in Laguna Beach.</figcaption>
+</figure>
 
 ## Why Kairos
 
