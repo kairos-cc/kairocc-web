@@ -1,0 +1,29 @@
+---
+layout: blog
+title: The Window
+description: Notes on data platforms, leadership, industry shifts and building companies, by Kai Silva, founder of Kairos Consulting Collective.
+image: /assets/og-the-window.jpg
+---
+<header class="max-w-3xl mx-auto px-6 pt-16 pb-10">
+    <p class="text-xs font-bold uppercase tracking-widest text-teal-400 mb-4">A Blog by Kai Silva</p>
+    <h1 class="text-5xl md:text-6xl font-black tracking-tight mb-4">The Window</h1>
+    <p class="text-xl text-slate-400">{{ site.tagline }}</p>
+</header>
+
+<main class="max-w-3xl mx-auto px-6 pb-16">
+    {% if site.posts.size == 0 %}
+    <p class="text-slate-400">The first post is on its way.</p>
+    {% endif %}
+    <ul class="space-y-6">
+    {% for post in site.posts %}
+        <li>
+            <a href="{{ post.url }}" class="group block bg-slate-900 border border-slate-800 hover:border-teal-500/60 rounded-2xl p-6 transition">
+                <p class="text-xs text-slate-500 mb-2"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>{% if post.category_label %} · {{ post.category_label }}{% endif %}</p>
+                <h2 class="text-2xl font-black tracking-tight mb-2 group-hover:text-teal-400 transition">{{ post.title }}</h2>
+                {% if post.description %}<p class="text-slate-400">{{ post.description }}</p>{% endif %}
+            </a>
+        </li>
+    {% endfor %}
+    </ul>
+    <p class="mt-10 text-sm text-slate-500">Follow along by <a href="/blog/feed.xml" class="text-teal-400 hover:text-teal-300">RSS</a> or on <a href="https://www.linkedin.com/in/hire-kai/" class="text-teal-400 hover:text-teal-300">LinkedIn</a>.</p>
+</main>

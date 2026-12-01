@@ -1,0 +1,41 @@
+# Jekyll settings for kairoscc.io (GitHub Pages).
+# Only files with front matter are processed; the existing static pages are copied as-is.
+title: The Window
+tagline: Notes on data platforms, leadership and building companies, with the occasional detour into life.
+description: Notes on data platforms, leadership, industry shifts and building companies, by Kai Silva, founder of Kairos Consulting Collective.
+url: https://kairoscc.io
+lang: en_US
+timezone: America/Los_Angeles
+author:
+  name: Kai Silva
+  url: https://kairoscc.io/founder/
+
+permalink: /blog/:title/
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      image: /assets/og-the-window.jpg
+
+# Internal files that must never be published
+exclude:
+  - README.md
+  - GEMINI.md
+  - CLAUDE.md
+  - .gitignore
