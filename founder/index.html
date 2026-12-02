@@ -30,7 +30,7 @@
       "name": "Kai Silva",
       "image": "https://kairoscc.io/assets/founder/kai-silva.jpg",
       "alumniOf": [{ "@type": "CollegeOrUniversity", "name": "Pepperdine Graziadio Business School" }, { "@type": "CollegeOrUniversity", "name": "Vanguard University of Southern California" }],
-      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "Databricks Certified Data Engineer Professional" },
+      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "Databricks Certified Data Engineer Professional", "credentialCategory": "certification", "recognizedBy": { "@type": "Organization", "name": "Databricks" }, "dateCreated": "2026-03-06", "expires": "2028-03-06" },
       "jobTitle": "Founder",
       "worksFor": { "@type": "Organization", "name": "Kairos Consulting Collective, LLC", "url": "https://kairoscc.io/" },
       "sameAs": ["https://www.linkedin.com/in/hire-kai/"],
@@ -128,9 +128,16 @@
         </section>
 
         <section class="bg-slate-900 border border-slate-800 rounded-2xl p-8">
-            <h2 class="text-lg font-bold mb-4">Credentials</h2>
-            <dl class="grid sm:grid-cols-3 gap-4 text-sm">
-                <div><dt class="text-slate-500">Certification</dt><dd class="text-slate-200">Databricks Certified Data Engineer Professional</dd></div>
+            <h2 class="text-lg font-bold mb-6">Credentials</h2>
+            <div class="flex flex-col sm:flex-row sm:items-center gap-6 pb-6 mb-6 border-b border-slate-800">
+                <img src="/assets/founder/databricks-data-engineer-professional.png" alt="Databricks Certified Data Engineer Professional badge" width="273" height="366" loading="lazy" class="w-24 h-auto shrink-0">
+                <div>
+                    <p class="font-bold text-slate-100">Databricks Certified Data Engineer Professional</p>
+                    <p class="text-sm text-slate-400 mt-1">Databricks' advanced data engineering certification: production pipelines, Delta Lake, Unity Catalog governance, testing and deployment.</p>
+                    <p class="text-xs text-slate-500 mt-2">Earned March 2026 &middot; Valid through March 2028</p>
+                </div>
+            </div>
+            <dl class="grid sm:grid-cols-2 gap-4 text-sm">
                 <div><dt class="text-slate-500">Graduate</dt><dd class="text-slate-200">MBA, Pepperdine Graziadio Business School</dd></div>
                 <div><dt class="text-slate-500">Undergraduate</dt><dd class="text-slate-200">B.A. Business Administration, Vanguard University of Southern California</dd></div>
             </dl>
