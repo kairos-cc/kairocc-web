@@ -27,8 +27,10 @@
       "@type": "Organization",
       "name": "Kairos Consulting Collective, LLC",
       "email": "info@kairoscc.io",
+      "telephone": "+19495249114",
       "address": {
         "@type": "PostalAddress",
+        "addressLocality": "Orange County",
         "addressRegion": "CA",
         "addressCountry": "US"
       },
@@ -50,7 +52,10 @@
 
     <nav class="max-w-6xl mx-auto px-6 pt-8 flex items-center justify-between">
         <a href="/" class="inline-flex items-center gap-3" aria-label="Kairos Consulting Collective home"><img src="/assets/kairos-mark.svg" alt="" class="h-7 w-auto"><span class="font-black tracking-widest text-lg text-slate-100">KAIROS</span></a>
-        <a href="/blog/" class="text-sm font-bold text-teal-400 hover:text-teal-300 transition">The Window</a>
+        <div class="flex items-center gap-6">
+            <a href="#contact" class="text-sm font-bold text-slate-300 hover:text-teal-300 transition">Contact</a>
+            <a href="/blog/" class="text-sm font-bold text-teal-400 hover:text-teal-300 transition">The Window</a>
+        </div>
     </nav>
 
     <!-- Hero -->
@@ -140,10 +145,34 @@
                 </div>
                 <div>
                     <dt class="text-slate-500">Contact</dt>
-                    <dd><a href="mailto:info@kairoscc.io" class="text-teal-400 hover:text-teal-300">info@kairoscc.io</a></dd>
+                    <dd><a href="mailto:info@kairoscc.io" class="text-teal-400 hover:text-teal-300">info@kairoscc.io</a><br><a href="tel:+19495249114" class="text-teal-400 hover:text-teal-300">(949) 524-9114</a></dd>
                 </div>
             </dl>
         </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="max-w-4xl mx-auto px-6 pb-24 scroll-mt-8">
+        <h2 class="text-2xl font-bold mb-2">Contact</h2>
+        <p class="text-slate-400 mb-8">Questions about Kairos Data Systems, Rackside or a consulting engagement? Reach out directly.</p>
+        <div class="grid sm:grid-cols-3 gap-4">
+            <a href="mailto:info@kairoscc.io" class="block bg-slate-900 border border-slate-800 hover:border-teal-400 rounded-2xl p-6 transition">
+                <p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Email</p>
+                <p class="font-semibold text-slate-100">info@kairoscc.io</p>
+                <p class="text-sm text-slate-400 mt-2">Best for product, licensing and support questions.</p>
+            </a>
+            <a href="tel:+19495249114" class="block bg-slate-900 border border-slate-800 hover:border-teal-400 rounded-2xl p-6 transition">
+                <p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Phone</p>
+                <p class="font-semibold text-slate-100">(949) 524-9114</p>
+                <p class="text-sm text-slate-400 mt-2">Calls and texts. Leave a voicemail and we'll get back to you.</p>
+            </a>
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+                <p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Location</p>
+                <p class="font-semibold text-slate-100">Orange County, CA</p>
+                <p class="text-sm text-slate-400 mt-2">Serving clients remotely across the United States.</p>
+            </div>
+        </div>
+        <p class="text-sm text-slate-500 mt-6">Prefer LinkedIn? <a href="https://www.linkedin.com/in/hire-kai/" class="text-teal-400 hover:text-teal-300">Connect with Kai Silva</a>.</p>
     </section>
 
     <footer class="border-t border-slate-900 max-w-6xl mx-auto px-6 py-12 text-xs text-slate-500">
@@ -151,6 +180,7 @@
             <div class="space-y-1 text-center md:text-left">
                 <p class="text-slate-400 font-semibold">Kairos Consulting Collective, LLC</p>
                 <p>Orange County, California, United States</p>
+                <p><a href="tel:+19495249114" class="hover:text-teal-400 transition">(949) 524-9114</a></p>
                 <p>© 2026 Kairos Consulting Collective, LLC. All rights reserved.</p>
             </div>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 text-center md:text-right">
@@ -162,6 +192,8 @@
                     <a href="/founder/" class="hover:text-teal-400 transition">Founder</a>
                 <span class="text-slate-700">|</span>
                 <a href="/blog/" class="hover:text-teal-400 transition">The Window</a>
+                <span class="text-slate-700">|</span>
+                <a href="#contact" class="hover:text-teal-400 transition">Contact</a>
                 </nav>
                 <span class="hidden sm:inline text-slate-700">|</span>
                 <a href="https://datasystems.kairoscc.io/legal/privacy" class="hover:text-teal-400 transition">Privacy</a>
