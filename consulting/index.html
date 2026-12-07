@@ -78,7 +78,7 @@
                         <li>✓ 90-day roadmap: first move, tool, cost and owner</li>
                     </ul>
                 </div>
-                <a href="mailto:info@kairoscc.io?subject=AI%20Enablement%20Sprint%20discovery%20call" class="block w-full text-center bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold py-3 rounded-xl mt-8 transition">Book a free discovery call</a>
+                <a href="#book" data-offer="AI Enablement Sprint" class="block w-full text-center bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold py-3 rounded-xl mt-8 transition">Book a free discovery call</a>
             </div>
 
             <!-- Data Platform Assessment -->
@@ -101,7 +101,7 @@
                         <li>✓ $500 credit toward the Kairos Data Systems Small Team Edition</li>
                     </ul>
                 </div>
-                <a href="mailto:info@kairoscc.io?subject=Data%20Platform%20Assessment%20discovery%20call" class="block w-full text-center bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold py-3 rounded-xl mt-8 transition">Book a free discovery call</a>
+                <a href="#book" data-offer="Data Platform Assessment" class="block w-full text-center bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold py-3 rounded-xl mt-8 transition">Book a free discovery call</a>
             </div>
 
         </div>
@@ -130,6 +130,64 @@
                 <p class="text-teal-400 font-black text-2xl mb-2">04</p>
                 <h3 class="font-bold mb-2">You execute</h3>
                 <p class="text-sm text-slate-400">Run the plan yourself, use our templates, or add advisory check-ins while you build.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discovery call form -->
+    <section id="book" class="max-w-3xl mx-auto px-6 pb-24 scroll-mt-8">
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-8">
+            <h2 class="text-2xl font-bold mb-2">Book a Free Discovery Call</h2>
+            <p class="text-slate-400 text-sm mb-6">Tell us a little about your business. We'll reply within one business day with times for a 30-minute call.</p>
+            <form id="discovery-form" class="space-y-4" novalidate>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <label class="block text-sm">
+                        <span class="text-slate-300">Name</span>
+                        <input name="name" type="text" required autocomplete="name" maxlength="120" class="mt-1 w-full bg-slate-950 border border-slate-700 focus:border-teal-400 focus:outline-none rounded-lg px-3 py-2 text-slate-100">
+                    </label>
+                    <label class="block text-sm">
+                        <span class="text-slate-300">Work email</span>
+                        <input name="email" type="email" required autocomplete="email" maxlength="200" class="mt-1 w-full bg-slate-950 border border-slate-700 focus:border-teal-400 focus:outline-none rounded-lg px-3 py-2 text-slate-100">
+                    </label>
+                    <label class="block text-sm">
+                        <span class="text-slate-300">Company</span>
+                        <input name="company" type="text" required autocomplete="organization" maxlength="160" class="mt-1 w-full bg-slate-950 border border-slate-700 focus:border-teal-400 focus:outline-none rounded-lg px-3 py-2 text-slate-100">
+                    </label>
+                    <label class="block text-sm">
+                        <span class="text-slate-300">Team size</span>
+                        <select name="team_size" required class="mt-1 w-full bg-slate-950 border border-slate-700 focus:border-teal-400 focus:outline-none rounded-lg px-3 py-2 text-slate-100">
+                            <option value="">Select…</option>
+                            <option>1–10</option>
+                            <option>11–50</option>
+                            <option>51–250</option>
+                            <option>250+</option>
+                        </select>
+                    </label>
+                </div>
+                <label class="block text-sm">
+                    <span class="text-slate-300">Which offer?</span>
+                    <select name="offer" id="offer-select" required class="mt-1 w-full bg-slate-950 border border-slate-700 focus:border-teal-400 focus:outline-none rounded-lg px-3 py-2 text-slate-100">
+                        <option value="">Select…</option>
+                        <option>AI Enablement Sprint</option>
+                        <option>Data Platform Assessment</option>
+                        <option>Not sure yet</option>
+                    </select>
+                </label>
+                <label class="block text-sm">
+                    <span class="text-slate-300">What's the main problem you want to solve?</span>
+                    <textarea name="message" rows="4" required maxlength="2000" class="mt-1 w-full bg-slate-950 border border-slate-700 focus:border-teal-400 focus:outline-none rounded-lg px-3 py-2 text-slate-100"></textarea>
+                </label>
+                <!-- Spam trap: hidden from people, filled by bots -->
+                <div class="hidden" aria-hidden="true">
+                    <label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+                </div>
+                <p class="text-xs text-slate-500">We use your details only to respond to this request. See our <a href="https://datasystems.kairoscc.io/legal/privacy" class="text-teal-400 hover:text-teal-300">privacy policy</a>.</p>
+                <p id="form-error" class="hidden text-sm text-red-400" role="alert"></p>
+                <button type="submit" id="form-submit" class="w-full bg-teal-500 hover:bg-teal-400 disabled:opacity-60 text-slate-950 font-bold py-3 rounded-xl transition">Request a call</button>
+            </form>
+            <div id="form-success" class="hidden text-center py-8" role="status">
+                <p class="text-2xl font-bold text-teal-400 mb-2">Thanks, we got it.</p>
+                <p class="text-slate-400">We'll reply within one business day. Questions in the meantime? Email <a href="mailto:info@kairoscc.io" class="text-teal-400 hover:text-teal-300">info@kairoscc.io</a>.</p>
             </div>
         </div>
     </section>
@@ -194,6 +252,47 @@
             </div>
         </div>
     </footer>
+
+    <script>
+    (function () {
+        var ENDPOINT = 'https://hook.us2.make.com/pcrul12tyf7nkxdvte193e14moc8o7do';
+        var form = document.getElementById('discovery-form');
+        var select = document.getElementById('offer-select');
+        var errorEl = document.getElementById('form-error');
+        var submitBtn = document.getElementById('form-submit');
+
+        document.querySelectorAll('a[data-offer]').forEach(function (a) {
+            a.addEventListener('click', function () { select.value = a.getAttribute('data-offer'); });
+        });
+
+        form.addEventListener('input', function () { errorEl.classList.add('hidden'); });
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            errorEl.classList.add('hidden');
+            if (!form.checkValidity()) {
+                errorEl.textContent = 'Please fill in every field with a valid email address.';
+                errorEl.classList.remove('hidden');
+                form.reportValidity();
+                return;
+            }
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending…';
+            fetch(ENDPOINT, { method: 'POST', body: new FormData(form), mode: 'no-cors' })
+                .then(function () {
+                    form.classList.add('hidden');
+                    document.getElementById('form-success').classList.remove('hidden');
+                    if (typeof gtag === 'function') gtag('event', 'generate_lead', { offer: select.value });
+                })
+                .catch(function () {
+                    errorEl.textContent = 'Something went wrong. Please email info@kairoscc.io instead.';
+                    errorEl.classList.remove('hidden');
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Request a call';
+                });
+        });
+    })();
+    </script>
 
 </body>
 </html>
