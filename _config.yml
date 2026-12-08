@@ -39,3 +39,4 @@ exclude:
   - GEMINI.md
   - CLAUDE.md
   - .gitignore
+  - tools
