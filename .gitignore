@@ -1,3 +1,5 @@
 .env
 deploy_catalog.py
 deploy_catalog.py
+tools/device-shots/bezels/
+tools/device-shots/shots/
