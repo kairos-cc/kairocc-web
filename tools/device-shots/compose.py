@@ -83,7 +83,12 @@ def main(argv: list[str]) -> None:
     if device:
         screen = launch_screen(size, device)
     else:
-        screen = Image.open(screen_arg).convert("RGBA").resize(size, Image.LANCZOS)
+        shot = Image.open(screen_arg).convert("RGBA")
+        # Fill the opening without stretching: scale to cover, then trim the overflow evenly.
+        scale = max(size[0] / shot.width, size[1] / shot.height)
+        shot = shot.resize((round(shot.width * scale), round(shot.height * scale)), Image.LANCZOS)
+        cx, cy = (shot.width - size[0]) // 2, (shot.height - size[1]) // 2
+        screen = shot.crop((cx, cy, cx + size[0], cy + size[1]))
 
     canvas = Image.new("RGBA", bezel.size, (0, 0, 0, 0))
     canvas.paste(screen, (left, top))
