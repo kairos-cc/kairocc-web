@@ -29,8 +29,9 @@ LAUNCH_WIDTH = {"iphone": 170 / 402, "tv": 420 / 1920}
 WEB_MAX = 1600  # longest side of the published image, in pixels
 
 
-def screen_box(bezel: Image.Image) -> tuple[int, int, int, int]:
-    """Bounding box of the transparent opening enclosed by the device frame."""
+def screen_box(bezel: Image.Image) -> tuple[tuple[int, int, int, int], Image.Image]:
+    """Bounding box of the transparent opening enclosed by the device frame, and a mask
+    of everything outside the device (so the screenshot never shows past the frame)."""
     w, h = bezel.size
     alpha = bezel.getchannel("A").load()
     outside = bytearray(w * h)
@@ -54,7 +55,8 @@ def screen_box(bezel: Image.Image) -> tuple[int, int, int, int]:
                 ys.append(y)
     if not xs:
         sys.exit("No enclosed transparent screen found. Is this an Apple bezel PNG with a transparent screen?")
-    return min(xs), min(ys), max(xs) + 1, max(ys) + 1
+    mask = Image.frombytes("L", (w, h), bytes(outside)).point(lambda v: 0 if v else 255)
+    return (min(xs), min(ys), max(xs) + 1, max(ys) + 1), mask
 
 
 def launch_screen(size: tuple[int, int], device: str) -> Image.Image:
@@ -76,7 +78,7 @@ def main(argv: list[str]) -> None:
         sys.exit(__doc__)
 
     bezel = Image.open(bezel_path).convert("RGBA")
-    left, top, right, bottom = screen_box(bezel)
+    (left, top, right, bottom), inside = screen_box(bezel)
     size = (right - left, bottom - top)
     if device:
         screen = launch_screen(size, device)
@@ -86,6 +88,7 @@ def main(argv: list[str]) -> None:
     canvas = Image.new("RGBA", bezel.size, (0, 0, 0, 0))
     canvas.paste(screen, (left, top))
     canvas.alpha_composite(bezel)
+    canvas.putalpha(Image.composite(canvas.getchannel("A"), Image.new("L", canvas.size, 0), inside))
     canvas = canvas.crop(canvas.getbbox())
     canvas.thumbnail((WEB_MAX, WEB_MAX), Image.LANCZOS)
     canvas.save(out, quality=90) if out.endswith(".webp") else canvas.save(out)
