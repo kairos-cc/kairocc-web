@@ -39,30 +39,45 @@
 </head>
 <body class="bg-[#141414] text-white antialiased">
 
-    <nav class="max-w-4xl mx-auto px-6 pt-8">
-        <a href="/" class="text-sm text-neutral-400 hover:text-[#F5C518] transition">← Kairos Consulting Collective</a>
+    <nav class="max-w-6xl mx-auto px-6 pt-6 flex items-center justify-between">
+        <a href="/rackside/" class="flex items-center gap-3" aria-label="Rackside home">
+            <img src="/assets/rackside/rackside-symbol.png" alt="" width="640" height="525" class="h-9 w-auto">
+            <span class="teko text-3xl font-semibold text-[#F5C518] pt-1">Rackside</span>
+        </a>
+        <div class="flex items-center gap-6 text-sm">
+            <a href="/" class="hidden sm:inline text-neutral-400 hover:text-[#F5C518] transition">Kairos Consulting Collective</a>
+            <a href="https://www.instagram.com/racksideapp/" class="text-white hover:text-[#F5C518] transition">@racksideapp</a>
+        </div>
     </nav>
 
-    <header class="max-w-4xl mx-auto px-6 pt-14 pb-12 text-center">
-        <img src="/assets/rackside/rackside-symbol.png" alt="" width="640" height="525" class="mx-auto h-28 md:h-36 w-auto mb-6">
-        <h1 class="teko text-8xl md:text-9xl font-semibold text-[#F5C518] mb-3">Rackside</h1>
-        <p class="teko text-2xl md:text-3xl text-neutral-400 mb-6">Coming Soon to the App Store</p>
-        <p class="text-xl text-white max-w-2xl mx-auto">
-            Garage gym training that knows what's in your garage. For iPhone, Apple Watch and Apple TV.
-        </p>
-    </header>
-
-    <section class="max-w-6xl mx-auto px-6 pb-14" aria-label="Rackside on Apple TV, iPhone and Apple Watch">
-        <div class="flex flex-col md:flex-row items-center md:items-end justify-center gap-8 md:gap-8">
-            <img src="/assets/rackside/devices/tv.webp" alt="The Rackside whiteboard on Apple TV: the warm-up timer and checklist next to every lift of the day" width="1600" height="994" loading="lazy" class="w-full max-w-xl h-auto">
-            <div class="flex items-end gap-6">
-                <img src="/assets/rackside/devices/iphone.webp" alt="Rackside on iPhone: the warm-up timer and checklist" width="776" height="1600" loading="lazy" class="h-80 md:h-[26rem] w-auto">
-                <img src="/assets/rackside/devices/watch.webp" alt="Rackside on Apple Watch: ticking off the warm-up" width="561" height="896" loading="lazy" class="h-36 md:h-44 w-auto">
+    <header class="max-w-6xl mx-auto px-6 pt-8 md:pt-12 pb-16 grid md:grid-cols-12 gap-10 md:gap-10 items-center">
+        <div class="md:col-span-5 text-center md:text-left">
+            <p class="teko text-xl md:text-2xl text-[#F5C518] mb-4 flex items-center gap-3 justify-center md:justify-start">
+                <span class="inline-block w-10 h-[3px] bg-[#F5C518]" aria-hidden="true"></span>Coming soon to the App Store
+            </p>
+            <h1 class="teko font-semibold text-7xl md:text-[5.25rem] xl:text-[6.5rem] mb-6">Your garage.<br><span class="text-[#F5C518]">Your program.</span></h1>
+            <p class="text-lg md:text-xl text-white mb-3 max-w-md mx-auto md:mx-0">Training built around the equipment you own, coached set by set, with your TV as the whiteboard.</p>
+            <p class="text-sm text-neutral-400 mb-8">For iPhone, Apple Watch and Apple TV</p>
+            <div class="flex flex-wrap gap-3 justify-center md:justify-start">
+                <a href="https://www.instagram.com/racksideapp/" class="bg-[#F5C518] hover:bg-[#F5C518]/90 text-[#141414] font-semibold px-6 py-3 rounded-full transition">Follow the build</a>
+                <a href="#features" class="border border-[#2B2B2B] hover:border-[#F5C518] text-white font-semibold px-6 py-3 rounded-full transition">How it works</a>
             </div>
         </div>
-    </section>
 
-    <main class="max-w-4xl mx-auto px-6 pb-16 space-y-8">
+        <div class="md:col-span-7" aria-label="Rackside on Apple TV, iPhone and Apple Watch" role="img">
+            <div class="relative w-full aspect-[6/5] max-w-2xl mx-auto">
+                <!-- A bumper plate in Rackside Yellow: lifts the black TV off the charcoal page -->
+                <div class="absolute rounded-full bg-[#F5C518] w-[74%] aspect-square top-[2%] left-[20%]" aria-hidden="true">
+                    <div class="absolute inset-[38%] rounded-full bg-[#141414]"></div>
+                </div>
+                <img src="/assets/rackside/devices/tv.webp" alt="The Rackside whiteboard on Apple TV: the warm-up timer and checklist next to every lift of the day" width="1600" height="994" class="absolute w-[86%] h-auto right-0 top-[10%] drop-shadow-2xl">
+                <img src="/assets/rackside/devices/iphone.webp" alt="Rackside on iPhone: the warm-up timer and checklist" width="776" height="1600" class="absolute h-[80%] w-auto left-[2%] bottom-0 drop-shadow-2xl">
+                <img src="/assets/rackside/devices/watch.webp" alt="Rackside on Apple Watch: ticking off the warm-up" width="561" height="896" class="absolute h-[30%] w-auto right-[8%] bottom-0 drop-shadow-2xl">
+            </div>
+        </div>
+    </header>
+
+    <main id="features" class="max-w-4xl mx-auto px-6 pb-16 space-y-8 scroll-mt-8">
         <section class="grid md:grid-cols-2 gap-6">
             <div class="bg-[#1F1F1F] border border-[#2B2B2B] rounded-2xl p-6">
                 <h2 class="teko text-3xl font-medium mb-2 text-[#F5C518]">Built Around Your Equipment</h2>
